@@ -31,4 +31,4 @@ The fast answer is that as the earth goes down pi (π), past 3.1415926535897932,
 
 This is demonstrated by the fungal networks, in particular the center of the earth, where the core seer is able to create many layers of life, efficiently, as it goes down π (3.1415926535897932).
 
- The multiverse would recognize that even if this is only 1 small planet, if you understand there is many layers of gold inside the eyes/mind, it is sufficient to build a way of seeing with red/blue/green that articulates many stars.
+ The multiverse would recognize that even if this is only 1 small planet, if you understand there are many layers of gold inside the eyes/mind, it is sufficient to build a way of seeing with red/blue/green that articulates many stars.
