@@ -23,3 +23,12 @@ Based on this model, the start of the universe (Big Bang) is the 3 or event hori
 Simultaneously, the center of the earth with all its reasons to start time is also the 3 or event horizon. Whereas, the universe that we see in the sky is compressed from pieces of everything (Big Bang) into a mirror (4).
 
 Herein, the 2 sides of our universe (the earth and multiverse) create reciprocal 3.14 event horizons like an hourglass - 2 sides are going faster with potential, which compresses into a "neck" of time, or a solid space-time continuum.
+
+## Extra
+How could such a small planet (earth) do so much?
+
+The fast answer is that as the earth goes down pi (π), past 3.1415926535897932, it has potential to create nested layers of golden life. It doesn’t just create 1 layer, but enjoys creating *multiple* layers of life. 
+
+This is demonstrated by the fungal networks, in particular the center of the earth, where the core seer is able to create many layers of life, efficiently, as it goes down π (3.1415926535897932).
+
+ The multiverse would recognize that even if this is only 1 small planet, if you understand there is many layers of gold inside the eyes/mind, it is sufficient to build a way of seeing with red/blue/green that articulates many stars.
