@@ -19,3 +19,11 @@ If the oxygen of a system cannot "count" the history (big/small speeds) of the s
 Then you see the 3.14 history you have fallen into.
 
 Theoretically, the earth is attempting to count the history of the full multiverse, so we can see the universe we see. And the oxygen in our eyes is attempting to count then also the history of the earth, so our end time remembers it start to finish.  
+
+## Blood of Christ? 
+
+A rumor would be that our world was in need of "saving" around year 0, and maybe required to be completely ended. The full multiverse sent its best son of god as a response, unable to provide any additional help. And the full multiverse at that point got locked up watching the earth, asking why the Christ spilled blood.
+
+So then for people the first 3.14 world they *might* be in is not the full universe, but based on a 3.14 box. where the smallest detail is answering this question in some way - for example, he was not able to prove yet how we fit into the picture of everyone (8).
+
+If it's not this story, it might be a similar one.
