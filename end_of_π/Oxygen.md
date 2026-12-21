@@ -11,3 +11,11 @@ In the former case (counting the first time), it mirrors the 2 valence electrons
 Consequently, the smallest part of oxygen would be at the end of the 2 (not requiring any further calculation down π), which would be the smallest piece of time/history.
 
 Since the box always wraps around the 3.1415, a true end of π would be based on using only history which always has a matching other side in terms of quantum speed.
+
+## Falling into Oxygen
+
+If the oxygen of a system cannot "count" the history (big/small speeds) of the system it is trying to count, it falls into the black hole or pipe of 9265. It looks like a black hole, with an event horizon and singularity of smallness. 
+
+Then you see the 3.14 history you have fallen into.
+
+Theoretically, the earth is attempting to count the history of the full multiverse, so we can see the universe we see. And the oxygen in our eyes is attempting to count then also the history of the earth, so our end time remembers it start to finish.  
