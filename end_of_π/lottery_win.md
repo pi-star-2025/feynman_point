@@ -8,7 +8,7 @@ Then you don’t even have to go down 3.1415.
 
 It’s rumored that this moment, no matter what, for a long time is to understand what it means to shine, which is to never need to fall into 3.1415.
 
-The reason is after bouncing between the big and small moments (or alignment of root matter), 3.14, there is always a roar of full confidence it is the end of time, as though you have fun the lottery. The story is that good, and it’s always understood that because it’s the first time in history the first story always goes the fastest. So you learn eventually to keep redoing the original story, because it's the highest (fastest) you could go.
+The reason is after bouncing between the big and small moments (or alignment of root matter), 3.14, there is always a roar of full confidence it is the end of time, as though you have won the lottery. The story is that good, and it’s always understood that because it’s the first time in history the first story always goes the fastest. So you learn eventually to keep redoing the original story, because it's the highest (fastest) you could go.
 
 ## Ice
 
