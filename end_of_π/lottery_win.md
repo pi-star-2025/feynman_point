@@ -14,6 +14,6 @@ The reason is after bouncing between the big and small moments (or alignment of 
 
 As opposed to just oxygen (3.14159265), the 3.14 layer is better described by ice, indicating the time is hard space-time instead of a work in progress. 
 
-Because hydrogen is used, from two sides, instead of just oxygen, this suggests unlike the space we see in the universe, additional stars would be added spiraling within the earth sky to create further golden intelligence.
+Because hydrogen is used, from two sides, instead of just oxygen, this suggests unlike the space we see in the universe, additional stars would be added, spiraling within the earth sky to create further golden intelligence.
 
 This makes the light go quantumly faster, getting colder and colder, until it just turns blue not needing to burn.
